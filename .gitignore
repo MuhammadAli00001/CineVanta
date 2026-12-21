@@ -1,0 +1,22 @@
+# Only static portfolio source is intended for this repository.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+/data/
+/dist/
+/node_modules/
+/.openai/
+/.wrangler/
+/worker/
+/drizzle/
+/server.mjs
+/admin.html
+/admin.js
+.DS_Store
+Thumbs.db
